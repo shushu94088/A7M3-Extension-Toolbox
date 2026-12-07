@@ -11,7 +11,7 @@ Sony **ILCE-7M3（α7 III，固件 4.04）** 的纯 RAM 拓展菜单工具。
 
 | 文件 | 说明 |
 |---|---|
-| [**A7M3-Toolbox-STUDIO-v3.1.0.zip**](https://github.com/shushu94088/A7M3-Extension-Toolbox/releases/latest) | 便携版 v3.1.0，自带 Python 运行时，解压即用 |
+| [**A7M3-Toolbox-STUDIO-v3.1.1.zip**](https://github.com/shushu94088/A7M3-Extension-Toolbox/releases/latest) | 便携版 v3.1.0，自带 Python 运行时，解压即用 |
 
 > 所有版本见 [Releases](https://github.com/shushu94088/A7M3-Extension-Toolbox/releases)。
 
@@ -96,7 +96,7 @@ Sony **ILCE-7M3（α7 III，固件 4.04）** 的纯 RAM 拓展菜单工具。
 | 6 | **选择快门音效** | 列表 | 本地音效 + **SD 卡音效**（`.wav` 机内编码 / `.adf`） |
 | 7 | **刷新音效列表** | 执行 | 重扫音效目录（本地 + SD 卡 `SFX/`） |
 | 8 | **恢复全部默认设置** | 执行 | 全部开关与音效恢复默认 |
-| 9 | **自定义 LUT** | 列表 | 关闭 / 预置风格 / 导入的 `.cube` / **SD 卡 `LUTS/`**，最多 12 项 |
+| 9 | **自定义 LUT** | 列表 | 关闭 / 预置风格 / 导入的 `.cube` / **SD 卡 `LUTS/`**，最多 20 项 |
 | 10 | **恢复原厂色彩** | 执行 | 写回原厂三张色彩表 |
 | 11 | **快门次数** | 查询 | 按 OK 弹窗显示累计曝光次数 |
 | 12 | **构图比例遮罩** | 12 档 | ⚠️ 实验行：绘制当前禁用（防闪烁） |
