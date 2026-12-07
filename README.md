@@ -7,6 +7,16 @@ Sony **ILCE-7M3（α7 III，固件 4.04）** 的纯 RAM 拓展菜单工具。
 
 ---
 
+## 📥 下载
+
+| 文件 | 说明 |
+|---|---|
+| [**A7M3-Toolbox-STUDIO-v3.0.0.zip**](https://github.com/shushu94088/A7M3-Extension-Toolbox/releases/download/v3.0.0/A7M3-Toolbox-STUDIO-v3.0.0.zip) | 便携版，14.4 MB，自带 Python 运行时，解压即用 |
+
+> 所有版本见 [Releases](https://github.com/shushu94088/A7M3-Extension-Toolbox/releases)。
+
+---
+
 ## ✨ 核心亮点
 
 - **一键注入**：自动完成载荷上传、原厂色彩基线同步、9 个插件逐个注入
