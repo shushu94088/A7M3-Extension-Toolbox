@@ -11,7 +11,7 @@ Sony **ILCE-7M3（α7 III，固件 4.04）** 的纯 RAM 拓展菜单工具。
 
 | 文件 | 说明 |
 |---|---|
-| [**A7M3-Toolbox-STUDIO-v3.0.0.zip**](https://github.com/shushu94088/A7M3-Extension-Toolbox/releases/download/v3.0.0/A7M3-Toolbox-STUDIO-v3.0.0.zip) | 便携版，14.4 MB，自带 Python 运行时，解压即用 |
+| [**A7M3-Toolbox-STUDIO-v3.0.1.zip**](https://github.com/shushu94088/A7M3-Extension-Toolbox/releases/latest) | 便携版，自带 Python 运行时，解压即用 |
 
 > 所有版本见 [Releases](https://github.com/shushu94088/A7M3-Extension-Toolbox/releases)。
 
@@ -132,6 +132,7 @@ Sony **ILCE-7M3（α7 III，固件 4.04）** 的纯 RAM 拓展菜单工具。
 | 注入提示 `无 0x0D95 / 0x0336` | **SONY USB DEVICE**（服务模式）未绑定 libusb-win32 | 重跑「安装/修复 USB 驱动」；完成后拔插相机重试 |
 | `connect failed` / `usb.core.USBError` | USB 过渡期 / 驱动刚装 | 拔插 USB 或断电重启相机后重试 |
 | 注入中途断开 | 相机休眠 / USB 供电不足 | 相机设为不休眠；用原装线；直插机身 USB |
+| 启动弹出 UIAutomationTypes 加载错误 | 系统 UI 自动化组件异常 | 升级 **v3.0.1+**（已静默处理，仅记录 crash.txt）|
 
 ### 注入 / 菜单
 
