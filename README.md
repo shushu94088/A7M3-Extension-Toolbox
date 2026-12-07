@@ -194,7 +194,9 @@ Sony **ILCE-7M3（α7 III，固件 4.04）** 的纯 RAM 拓展菜单工具。
 
 | 微信赞赏 | 支付宝 |
 |:--:|:--:|
-| <img src="docs/assets/sponsor-wechat.jpg" width="220" alt="微信赞赏码"> | <img src="docs/assets/sponsor-alipay.jpg" width="220" alt="支付宝收款码"> |
+| <img src="https://gcore.jsdelivr.net/gh/shushu94088/A7M3-Extension-Toolbox@main/docs/assets/sponsor-wechat.jpg" width="220" alt="微信赞赏码"> | <img src="https://gcore.jsdelivr.net/gh/shushu94088/A7M3-Extension-Toolbox@main/docs/assets/sponsor-alipay.jpg" width="220" alt="支付宝收款码"> |
+
+> 若上方二维码无法显示（GitHub 图片域名可能被网络屏蔽），可直接在软件「帮助 → 赞助支持者」中扫码。
 
 ## 🙏 致谢
 
