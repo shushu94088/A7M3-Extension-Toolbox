@@ -32,6 +32,14 @@
 - Sony-PMCA-RE：https://github.com/ma1co/Sony-PMCA-RE
 - libwdi / Zadig：https://github.com/pbatard/libwdi
 
+## robinshie/Sony_A7M3（FL 近似配方）
+
+- 来源：https://github.com/robinshie/Sony_A7M3
+- 许可：MIT
+- 用途：FL2 / FL3 近似 LUT 配方（`recipes/fl2-reference-srgb.json`、`recipes/leica-film-inspired.json`）。
+- 本项目仅使用其公开配方数据生成 3D LUT，不包含该仓库的固件、镜像或 Sony 专有内容。
+- FL2/FL3 为近似模拟，非 Sony 原厂算法，也非该仓库的官方发布成果。
+
 ## 商标声明
 
 “Sony”“α”“ILCE-7M3”等为 Sony 集团商标，本项目为社区研究项目，与 Sony 无隶属、
